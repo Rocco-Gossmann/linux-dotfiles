@@ -1,6 +1,6 @@
 {
     "global": { "check_for_updates": false },
-    "machine_specific": { "krbn-9339240e-1091-4f3a-84da-16c2a7a59ea0": { "external_editor_path": "/Users/Facilioo/Applications/VSCodium.app" } },
+    "machine_specific": { "krbn-9339240e-1091-4f3a-84da-16c2a7a59ea0": { "external_editor_path": "/Applications/VSCodium.app" } },
     "profiles": [
         {
             "complex_modifications": {
@@ -710,7 +710,7 @@
                                     "modifiers": { "mandatory": ["right_control"] }
                                 },
                                 "to": [
-                                    { "key_code": "non_us_backslash" },
+                                    { "key_code": "grave_accent_and_tilde" },
                                     { "key_code": "spacebar" }
                                 ],
                                 "type": "basic"
@@ -723,7 +723,7 @@
                                         "optional": ["left_shift", "left_command", "left_option", "left_control"]
                                     }
                                 },
-                                "to": [{ "key_code": "grave_accent_and_tilde" }],
+                                "to": [{ "key_code": "non_us_backslash" }],
                                 "type": "basic"
                             },
                             {
@@ -736,7 +736,7 @@
                                 },
                                 "to": [
                                     {
-                                        "key_code": "grave_accent_and_tilde",
+                                        "key_code": "non_us_backslash",
                                         "modifiers": ["left_shift"]
                                     }
                                 ],
@@ -752,7 +752,7 @@
                                 },
                                 "to": [
                                     {
-                                        "key_code": "grave_accent_and_tilde",
+                                        "key_code": "non_us_backslash",
                                         "modifiers": ["right_option"]
                                     }
                                 ],
@@ -878,7 +878,7 @@
                                         "modifiers": ["left_shift"]
                                     },
                                     {
-                                        "key_code": "grave_accent_and_tilde",
+                                        "key_code": "non_us_backslash",
                                         "modifiers": ["left_shift"]
                                     }
                                 ],
@@ -1024,7 +1024,7 @@
                                 "to": [
                                     { "key_code": "slash" },
                                     {
-                                        "key_code": "grave_accent_and_tilde",
+                                        "key_code": "non_us_backslash",
                                         "modifiers": ["left_shift"]
                                     }
                                 ],
@@ -1625,27 +1625,6 @@
                     },
                     "ignore": false,
                     "mouse_flip_vertical_wheel": true
-                },
-                {
-                    "identifiers": {
-                        "is_keyboard": true,
-                        "product_id": 45890,
-                        "vendor_id": 1133
-                    },
-                    "simple_modifications": [
-                        {
-                            "from": { "key_code": "grave_accent_and_tilde" },
-                            "to": [{ "key_code": "grave_accent_and_tilde" }]
-                        },
-                        {
-                            "from": { "key_code": "non_us_backslash" },
-                            "to": [{ "key_code": "non_us_backslash" }]
-                        },
-                        {
-                            "from": { "key_code": "right_command" },
-                            "to": [{ "key_code": "right_option" }]
-                        }
-                    ]
                 },
                 {
                     "identifiers": {
