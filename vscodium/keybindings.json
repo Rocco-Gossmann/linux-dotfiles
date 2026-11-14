@@ -66,6 +66,7 @@
 	{ "key": "cmd+shift+h", "command": "workbench.action.moveEditorLeftInGroup", "when": "!activeEditorIsFirstInGroup && isMac"},
 	{ "key": "alt+shift+h", "command": "workbench.action.moveEditorLeftInGroup", "when": "!activeEditorIsFirstInGroup && !isMac"},
 
+	{ "key": "cmd+shift+l", "command": "workbench.action.moveEditorRightInGroup", "when": "!activeEditorIsLastInGroup && isMac"},
 	{ "key": "alt+shift+l", "command": "workbench.action.moveEditorRightInGroup", "when": "!activeEditorIsLastInGroup && !isMac"},
 
 	{ "key": "cmd+shift+h", "command": "workbench.action.moveEditorToLeftGroup", "when": "activeEditorIsFirstInGroup && isMac"},
@@ -275,5 +276,9 @@
 	{ "key": "ctrl+space o r", "command": "-openCodeCommunicator.ocreference", "when": "!terminalFocus" },
 	{ "key": "ctrl+space o c", "command": "-openCodeCommunicator.occopy", "when": "!terminalFocus" },
 	{ "key": "ctrl+space l l", "command": "-openCodeCommunicator.ocfocus", "when": "!terminalFocus" },
-	{ "key": "ctrl+space o l", "command": "-openCodeCommunicator.ocfocus", "when": "!terminalFocus" }
+	{ "key": "ctrl+space o l", "command": "-openCodeCommunicator.ocfocus", "when": "!terminalFocus" },
+	{ "key": "cmd+l", "command": "-expandLineSelection", "when": "textInputFocus" },
+	{ "key": "shift+cmd+l", "command": "-addCursorsAtSearchResults", "when": "fileMatchOrMatchFocus && searchViewletVisible" },
+	{ "key": "shift+cmd+l", "command": "-editor.action.selectHighlights", "when": "editorFocus" },
+	{ "key": "shift+cmd+l", "command": "-notebook.selectAllFindMatches", "when": "config.notebook.multiCursor.enabled && notebookFindWidgetFocused || config.notebook.multiCursor.enabled && notebookCellEditorFocused && activeEditor == 'workbench.editor.notebook'" }
 ]

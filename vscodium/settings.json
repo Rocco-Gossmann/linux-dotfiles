@@ -253,7 +253,7 @@
 		"neovim":     { "terminalName": "NeoVim"      , "startCommand": "nvim ${file}+${line}" },
         "llm":        { "terminalName": "LLM - Client", "startCommand": "opencode --port 8099" },
 
-		"just":      { "terminalName": "Just", "startCommand": "just ; zsh"       },
+		"just":      { "terminalName": "Just", "startCommand": "just || zsh"       },
 		"just.build": { "terminalName": "Just", "startCommand": "just build || zsh" },
 		"just.run":   { "terminalName": "Just", "startCommand": "just run || zsh"   },
 		"just.test":  { "terminalName": "Just", "startCommand": "just test ; zsh"  },
