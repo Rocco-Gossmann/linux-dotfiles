@@ -26,6 +26,8 @@ export DOTNET_CLI_UI_LANGUAGE=en
 # export TERM=xterm-256color
 export VISUAL=nvim
 export EDITOR=nvim
+[ -e "$HOME/dotnet" ] && export DOTNET_ROOT=$HOME/dotnet
+export DOTNET_CLI_TELEMETRY_OPTOUT=1
 
 # Usefull Aliasses
 #==============================================================================
@@ -102,10 +104,12 @@ export PATH="/opt/homebrew/opt/openjdk@25/bin:$PATH"
 [ -e "/opt/homebrew/bin" ] && export PATH="/opt/homebrew/bin:$PATH"
 
 [ -e "$HOME/bin" ] && export PATH="$HOME/bin:$PATH"
+[ -e "$HOME/dotnet" ] && export PATH="$HOME/dotnet:$PATH"
 [ -e "$HOME/.local/bin" ] && export PATH="$HOME/.local/bin:$PATH"
 [ -e "$HOME/.deno/bin" ] && export PATH="$HOME/.deno/bin:$PATH"
 [ -e "$HOME/go/bin" ] && export PATH="$HOME/go/bin:$PATH"
 [ -e "$HOME/.local/share/nvim/mason/bin" ] && export PATH="$HOME/.local/share/nvim/mason/bin:$PATH"
+
 
 
 # BM: source a bunch of stuff from homebrew and fixing homebrew permission
