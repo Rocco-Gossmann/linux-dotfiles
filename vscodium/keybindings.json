@@ -18,6 +18,7 @@
 	{ "key": "alt+o", "command": "workbench.action.openRecent"       , "when": "!isMac"                                 },
 	// Debugger Tweaks
 	{ "key": "f8"  , "command": "workbench.action.debug.stop"       , "when": "inDebugMode && !focusedSessionIsAttach"                 },
+	{ "key": "f8"  , "command": "workbench.action.debug.disconnect" , "when": "inDebugMode && focusedSessionIsAttach"                 },
 	{ "key": "g h" , "command": "editor.debug.action.showDebugHover", "when": "editorTextFocus && inDebugMode && vim.mode != 'Insert'" },
     // Zooming
     { "key": "ctrl+[BracketRight]", "command": "workbench.action.zoomIn"},
