@@ -1,7 +1,8 @@
 {
   "$schema": "https://opencode.ai/v2/cli.json",
   "theme": {
-    "name": "nord"
+    "name": "rosepine",
+    "mode": "system"
   },
   "keybinds": {
     "input.submit": "shift+return",
@@ -13,7 +14,22 @@
   "session": {
     "sidebar": "auto",
     "scrollbar": true,
-    "thinking": "show"
+    "thinking": "show",
+    "permissions": "prompt",
+    "new_location": "launch",
+    "tps": true,
+    "markdown": "rendered"
   },
-  "animations": true
+  "animations": true,
+  "tabs": {
+    "mode": "on",
+    "layout": "horizontal"
+  },
+  "prompt": {
+    "paste": "compact",
+    "image_preview": true
+  },
+  "terminal": {
+    "copy": "select"
+  }
 }
