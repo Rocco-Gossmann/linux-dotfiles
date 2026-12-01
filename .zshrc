@@ -101,6 +101,9 @@ export PATH="/opt/homebrew/opt/openjdk@25/bin:$PATH"
 [ -e "/opt/homebrew/sbin" ] && export PATH="/opt/homebrew/sbin:$PATH"
 [ -e "/opt/homebrew/bin" ] && export PATH="/opt/homebrew/bin:$PATH"
 
+[ -e "/Applications/Docker.app/Contents/Resources/bin" ] && export PATH="/Applications/Docker.app/Contents/Resources/bin:$PATH"
+
+
 [ -e "$HOME/bin" ] && export PATH="$HOME/bin:$PATH"
 [ -e "$HOME/.local/bin" ] && export PATH="$HOME/.local/bin:$PATH"
 [ -e "$HOME/.deno/bin" ] && export PATH="$HOME/.deno/bin:$PATH"
@@ -149,8 +152,12 @@ if [ "$ZSH_AUTOLAUNCH" != "" ]; then
 	bash -i -c $cmd
 fi
 
-
 # Added by LM Studio CLI (lms)
 export PATH="$PATH:/home/st/.lmstudio/bin"
 # End of LM Studio CLI section
 
+# The following lines have been added by Docker Desktop to enable Docker CLI completions.
+fpath=(/Users/Facilioo/.docker/completions $fpath)
+autoload -Uz compinit
+compinit
+# End of Docker CLI completions
