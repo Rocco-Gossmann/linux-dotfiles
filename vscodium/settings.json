@@ -252,8 +252,13 @@
 		"database":   { "terminalName": "DBUI"        , "startCommand": "nvim -c DBUI"         },
 		"ranger":     { "terminalName": "Ranger"      , "startCommand": "ranger"               },
 		"neovim":     { "terminalName": "NeoVim"      , "startCommand": "nvim ${file}+${line}" },
-        // "llm":        { "terminalName": "LLM - Client", "startCommand": "opencode --port 8099" }
-        "llm":        { "terminalName": "LLM - Client", "startCommand": "claude" }
+        "llm":        { "terminalName": "LLM - Client", "startCommand": "opencode --port 8099" },
+
+		"just":      { "terminalName": "Just", "startCommand": "just || zsh"       },
+		"just.build": { "terminalName": "Just", "startCommand": "just build || zsh" },
+		"just.run":   { "terminalName": "Just", "startCommand": "just run || zsh"   },
+		"just.test":  { "terminalName": "Just", "startCommand": "just test ; zsh"  },
+		"just.clean": { "terminalName": "Just", "startCommand": "just clean || zsh" },
 	},
 
 	//==========================================================================
@@ -263,4 +268,10 @@
 	"claudeCode.hideOnboarding": true,
 	"task.allowAutomaticTasks": "on",
 	"security.workspace.trust.untrustedFiles": "open",
+	"problems.defaultViewMode": "table",
+	"problems.showCurrentInStatus": true,
+	"eslint.problems.shortenToSingleLine": true,
+	"resharper.dataSharing.allowDataSharing": false,
+	"sharplsp.tutorial.showOnStartup": false,
+	"git.openRepositoryInParentFolders": "never",
 }

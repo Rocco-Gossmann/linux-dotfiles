@@ -1,46 +1,54 @@
 {
 	"$schema": "https://opencode.ai/config.json",
-	"model": "ollama.homemac/local_glm-4.7-flash:latest",
-	"autoupdate": false,
+	"model": "lmstudio.local/lmstudio",
+	"update": "disable",
+	"plugins": ["-opencode.provider.lmstudio"],
 
-	"provider": {
+	"providers": {
 
-		"ollama.homemac": {
-			"npm": "@ai-sdk/openai-compatible",
-			"name": "Ollama (MacMini)",
-			"limit": {
-				"context": 32768
-			},
-			"options": {
-				"baseURL": "http://homemac:11434/v1"
-			},
-			"models": {
-				"local_glm4.7-flash:latest": {
-					"name": "GLM-4.7-Flash"
-				},
-				"gemma4:26b": {
-					"name": "Gemma 4 26B",
-					"modalities": {
-						"input": ["text", "image"],
-						"output": ["text"]
-					}
-				}
-			}
-		},
-
-		"lmstudio.gpdwinmini": {
-			"npm": "@ai-sdk/openai-compatible",
-			"name": "GPDWinMini",
-			"limit": {
-				"context": 32768
-			},
-			"options": {
+		"lmstudio.homeai": {
+			"package": "@opencode/ai/providers/openai-compatible",
+			"name": "HomeAI (LMStudio)",
+			"settings": {
 				"baseURL": "http://homeai:1234/v1"
 			},
 			"models": {
-				"lmstudio": {
-					"name": "LM Studio",
-					"modalities": {
+				"google/gemma-4-12b": {
+					"name": "Gemma 4 12B (HomeAI)",
+					"capabilities": {
+						"tools": true,
+						"input": ["text", "image"],
+						"output": ["text"]
+					},
+					"limit": {
+						"context": 94000
+					}
+				},
+				"prism-ml/bonsai-27b": {
+					"name": "Bonsai 27B Q2 (HomeAI)",
+					"capabilities": {
+						"tools": true,
+						"input": ["text", "image"],
+						"output": ["text"]
+					},
+					"limit": {
+						"context": 74205
+					}
+				}
+			}
+		},
+
+		"llama.local": {
+			"package": "@opencode/ai/providers/openai-compatible",
+			"name": "Local AI (LLamaServer)",
+			"settings": {
+				"baseURL": "http://localhost:9931/v1"
+			},
+			"models": {
+				"llama-serve": {
+					"name": "LLama Server - Local AI",
+					"capabilities": {
+						"tools": true,
 						"input": ["text", "image"],
 						"output": ["text"]
 					}
@@ -48,19 +56,17 @@
 			}
 		},
 
-		"local": {
-			"npm": "@ai-sdk/openai-compatible",
-			"name": "Local AI",
-			"limit": {
-				"context": 32768
-			},
-			"options": {
-				"baseURL": "http://localhost:9931/v1"
+		"lmstudio.local": {
+			"package": "@opencode/ai/providers/openai-compatible",
+			"name": "Local AI (LMStudio)",
+			"settings": {
+				"baseURL": "http://localhost:1234/v1"
 			},
 			"models": {
 				"lmstudio": {
-					"name": "LLama Server",
-					"modalities": {
+					"name": "LM Studio - Local AI",
+					"capabilities": {
+						"tools": true,
 						"input": ["text", "image"],
 						"output": ["text"]
 					}
