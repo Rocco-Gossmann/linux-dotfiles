@@ -187,6 +187,7 @@
         "curly braces {}": "{|}",
         "Period .": ".",
         "Comma ,": ",",
+        "Markdown-Table": "\\|",
         "JSON-Object-Line": "{|}|,",
         "Multiple signs": "=|,|:",
         "Trailing comments #": "(?<=\\S.*)\\s+#",
