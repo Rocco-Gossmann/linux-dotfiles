@@ -1121,7 +1121,7 @@ binding = "Left Command+M"
 id = "raiseAllFloatingWindows"
 
 [[hotkeys]]
-binding = "Option+R"
+binding = "Left Option+R"
 id = "toggleFloatingFocus"
 
 [[hotkeys]]
