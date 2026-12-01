@@ -1,8 +1,29 @@
 {
 	"$schema": "https://opencode.ai/config.json",
-	"model": "lmstudio.local/lmstudio",
+	"model": "lmstudio.homeai/google/gemma-4-12b",
+	"default_agent": "ProjectManager",
 	"update": "disable",
 	"plugins": ["-opencode.provider.lmstudio"],
+
+	"experimental": {
+		"subagent_depth": 2
+	},
+	"agents": {
+		"plan": {
+			"mode": "all",
+			"permissions": [
+				{ "action": "edit", "resource": "+agent*", "effect": "allow" }
+			]
+		},
+		"build": {
+			"mode": "all"
+		},
+		"explore": {
+			"permissions": [
+				{ "action": "edit", "resource": "+agent*", "effect": "allow" }
+			]
+		}
+	},
 
 	"providers": {
 
