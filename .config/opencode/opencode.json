@@ -1,60 +1,54 @@
 {
 	"$schema": "https://opencode.ai/config.json",
 	"model": "lmstudio.local/lmstudio",
-	"autoupdate": false,
+	"update": "disable",
+	"plugins": ["-opencode.provider.lmstudio"],
 
-	"provider": {
-
-		"ollama.homeai": {
-			"npm": "@ai-sdk/openai-compatible",
-			"name": "HomeAI (Ollama)",
-			"limit": {
-				"context": 32768
-			},
-			"options": {
-				"baseURL": "http://homeai:11434/v1"
-			},
-			"models": {
-				"local_glm4.7-flash:latest": {
-					"name": "GLM-4.7-Flash - Home AI"
-				},
-				"gemma4:26b": {
-					"name": "Gemma 4 26B - Home AI",
-					"modalities": {
-						"input": ["text", "image"],
-						"output": ["text"]
-					}
-				}
-			}
-		},
+	"providers": {
 
 		"lmstudio.homeai": {
-			"npm": "@ai-sdk/openai-compatible",
+			"package": "@opencode/ai/providers/openai-compatible",
 			"name": "HomeAI (LMStudio)",
-			"options": {
+			"settings": {
 				"baseURL": "http://homeai:1234/v1"
 			},
 			"models": {
-				"lmstudio": {
-					"name": "LM Studio - Home AI",
-					"modalities": {
+				"google/gemma-4-12b": {
+					"name": "Gemma 4 12B (HomeAI)",
+					"capabilities": {
+						"tools": true,
 						"input": ["text", "image"],
 						"output": ["text"]
+					},
+					"limit": {
+						"context": 94000
+					}
+				},
+				"prism-ml/bonsai-27b": {
+					"name": "Bonsai 27B Q2 (HomeAI)",
+					"capabilities": {
+						"tools": true,
+						"input": ["text", "image"],
+						"output": ["text"]
+					},
+					"limit": {
+						"context": 74205
 					}
 				}
 			}
 		},
 
 		"llama.local": {
-			"npm": "@ai-sdk/openai-compatible",
+			"package": "@opencode/ai/providers/openai-compatible",
 			"name": "Local AI (LLamaServer)",
-			"options": {
+			"settings": {
 				"baseURL": "http://localhost:9931/v1"
 			},
 			"models": {
 				"llama-serve": {
 					"name": "LLama Server - Local AI",
-					"modalities": {
+					"capabilities": {
+						"tools": true,
 						"input": ["text", "image"],
 						"output": ["text"]
 					}
@@ -63,15 +57,16 @@
 		},
 
 		"lmstudio.local": {
-			"npm": "@ai-sdk/openai-compatible",
+			"package": "@opencode/ai/providers/openai-compatible",
 			"name": "Local AI (LMStudio)",
-			"options": {
+			"settings": {
 				"baseURL": "http://localhost:1234/v1"
 			},
 			"models": {
 				"lmstudio": {
 					"name": "LM Studio - Local AI",
-					"modalities": {
+					"capabilities": {
+						"tools": true,
 						"input": ["text", "image"],
 						"output": ["text"]
 					}

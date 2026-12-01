@@ -18,12 +18,16 @@
     "permissions": "prompt",
     "new_location": "launch",
     "tps": true,
-    "markdown": "rendered"
+    "markdown": "rendered",
+    "grouping": "auto",
+    "verbosity": "low"
   },
   "animations": true,
   "tabs": {
-    "mode": "on",
-    "layout": "horizontal"
+    "mode": "off",
+    "layout": "vertical",
+    "scope": "cwd",
+    "indicators": "numbers"
   },
   "prompt": {
     "paste": "compact",
@@ -31,5 +35,9 @@
   },
   "terminal": {
     "copy": "select"
-  }
+  },
+  "scroll": {
+    "acceleration": false
+  },
+  "mouse": true
 }
