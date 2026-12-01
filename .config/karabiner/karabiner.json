@@ -1655,6 +1655,10 @@
                     },
                     "simple_modifications": [
                         {
+                            "from": { "key_code": "application" },
+                            "to": [{ "key_code": "down_arrow" }]
+                        },
+                        {
                             "from": { "key_code": "left_command" },
                             "to": [{ "key_code": "left_option" }]
                         },
@@ -1663,16 +1667,12 @@
                             "to": [{ "key_code": "left_command" }]
                         },
                         {
-                            "from": { "key_code": "right_control" },
-                            "to": [{ "key_code": "right_arrow" }]
-                        },
-                        {
-                            "from": { "key_code": "application" },
-                            "to": [{ "key_code": "down_arrow" }]
-                        },
-                        {
                             "from": { "key_code": "right_command" },
                             "to": [{ "key_code": "left_arrow" }]
+                        },
+                        {
+                            "from": { "key_code": "right_control" },
+                            "to": [{ "key_code": "right_arrow" }]
                         },
                         {
                             "from": { "key_code": "right_shift" },
@@ -2012,6 +2012,15 @@
                             "to": [{ "key_code": "left_command" }]
                         }
                     ]
+                },
+                {
+                    "identifiers": {
+                        "is_keyboard": true,
+                        "is_pointing_device": true,
+                        "product_id": 28705,
+                        "vendor_id": 1256
+                    },
+                    "ignore": false
                 }
             ],
             "fn_function_keys": [
