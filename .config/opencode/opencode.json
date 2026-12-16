@@ -27,6 +27,17 @@
 
 	"providers": {
 
+		"unsloth": {
+			"name": "Unsloth",
+			"env": ["UNSLOTH_TOKEN"],
+			"package": "@opencode/ai/providers/openai-compatible",
+			"settings": { "baseURL": "http://127.0.0.1:8888/v1" },
+			"models": {
+				"unsloth/Qwen4-35B-A3B-GGUF": { "name": "Qwen4 35B A3B (Unsloth)" 
+				}
+			}
+		},
+
 		"lmstudio.homeai": {
 			"package": "@opencode/ai/providers/openai-compatible",
 			"name": "HomeAI (LMStudio)",
