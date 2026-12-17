@@ -1,6 +1,6 @@
 {
 	"$schema": "https://opencode.ai/config.json",
-	"model": "lmstudio.homeai/google/gemma-4-12b",
+	"model": "unsloth.homeai/unsloth/Qwen4-35B-A3B-GGUF",
 	"default_agent": "ProjectManager",
 	"update": "disable",
 	"plugins": ["-opencode.provider.lmstudio"],

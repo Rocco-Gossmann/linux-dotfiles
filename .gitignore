@@ -16,3 +16,4 @@
 /.config/herdr/release-notes.json
 .config/opencode/service.json
 /.config/omniwm/shell
+/+agent
