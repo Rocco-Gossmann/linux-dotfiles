@@ -169,7 +169,6 @@
     //==========================================================================
     "workbench.quickOpen.preserveInput": true,
     "search.quickOpen.includeHistory": true,
-    "workbench.editor.enablePreviewFromQuickOpen": true,
     "search.quickOpen.history.filterSortOrder": "recency",
     "workbench.startupEditor": "none",
     "editor.accessibilitySupport": "off",
@@ -273,5 +272,9 @@
 	"eslint.problems.shortenToSingleLine": true,
 	"resharper.dataSharing.allowDataSharing": false,
 	"sharplsp.tutorial.showOnStartup": false,
-	"git.openRepositoryInParentFolders": "never",
+    "git.openRepositoryInParentFolders": "never",
+    "gitlens.advanced.fileHistoryFollowsRenames": true,
+    "window.nativeTabs": true,
+    "window.restoreWindows": "preserve",
+    "workbench.editor.enablePreview": false,
 }
