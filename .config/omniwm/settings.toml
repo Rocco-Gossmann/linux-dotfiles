@@ -408,6 +408,13 @@ id = "E894AA71-79D0-4F4A-8AC6-A8ED320E4921"
 layout = "float"
 titleSubstring = "DEBUG"
 
+[[appRules]]
+assignToWorkspace = "1"
+bundleId = "com.microsoft.VSCode"
+id = "A9A2FA95-71F2-4E65-A53B-C43EB0951FF6"
+initialContainerPrimarySpan = 0.75
+layout = "tile"
+
 [[hotkeys]]
 binding = "Unassigned"
 id = "toggleScratchpad.1"
