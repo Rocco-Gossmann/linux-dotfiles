@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 
  opencode service stop || true
+ killall opencode > /dev/null 2>&1 || true
  sleep 2
 
 sqlite3 ~/.local/share/opencode/opencode.db <<'SQL'
