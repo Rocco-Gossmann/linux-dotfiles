@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+
+ opencode service stop || true
+ sleep 2
+
+sqlite3 ~/.local/share/opencode/opencode.db <<'SQL'
+
+PRAGMA foreign_keys = ON;   -- required: enables the CASCADEs below
+
+DELETE FROM session_v2;     -- cascades to messages, parts, inbox, blobs.
+
+VACUUM;
+
+SQL
+
+echo "" > ~/.local/share/opencode/log/opencode.log
+rm -rf ~/.local/share/opencode/shell
+rm -rf ~/.local/share/opencode/snapshot
+rm -rf ~/.local/share/opencode/tool-output
