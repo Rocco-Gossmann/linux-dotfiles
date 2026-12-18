@@ -1,0 +1,3 @@
+version,release_date,source,notes
+12,~2015-07,en.wikipedia.org/wiki/Microsoft_Edge_Legacy,First stable Edge for Windows 10 (Jul 29 2015); legacy EdgeHTML lineage — caniuse 'Edge >=12' floor corresponds to this initial release; UA version numbering of that era is not cleanly documented
+79,2020-01-15,,First Chromium-based Microsoft Edge; lineage jump from legacy EdgeHTML (which topped out around v44)

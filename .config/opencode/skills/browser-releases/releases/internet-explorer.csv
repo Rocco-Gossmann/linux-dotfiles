@@ -1,0 +1,3 @@
+version,release_date,source,notes
+10,2012-10-26,,Shipped with Windows 8 (GA Oct 26 2012); FileReader support partial per caniuse
+11,2013-10-17,,Final IE release; caniuse shows only partial FileReader support for the whole line

@@ -1,0 +1,2 @@
+version,release_date,source,notes
+6,~2012,,Desktop Safari 6 shipped with OS X Mountain Lion (Jul 2012); iOS Safari 6 the same year (iOS 6, Sep 2012); caniuse treats both as FileReader-capable floor

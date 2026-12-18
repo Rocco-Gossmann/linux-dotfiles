@@ -1,0 +1,3 @@
+version,release_date,source,notes
+11.1,~2011,,Presto-era Opera 11.x line (UA version prefixes were inconsistent); caniuse Opera >=11.1 floor; desktop stable reached v12 in late 2012
+80,~2024,forums.opera.com/topic/69468,Opera for Android aligned major versions to Chromium (v80 ships "Chromium 120 Desktop layout", late 2023–early 2024)

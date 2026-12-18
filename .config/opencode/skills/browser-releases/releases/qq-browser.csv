@@ -1,0 +1,2 @@
+version,release_date,source,notes
+14.9,~2024,"convert-avif.to browser listing; en.wikipedia.org/wiki/QQ_browser","Current Android build per caniuse floor entry; aggregator dates it 2024-03 but Wikipedia only corroborates the 14.x cycle as 2024 — vendor changelog unverified"

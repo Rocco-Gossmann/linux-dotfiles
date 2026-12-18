@@ -1,0 +1,2 @@
+version,release_date,source,notes
+15.5,,,caniuse floor entry for UC Browser for Android; version numbering jumps around frequently (v15.0.x app-store listings appear around Jan 2026); no authoritative public changelog found for v15.5 — further research needed if a date is required; re-verified Dec 2026 via uptodown/apkpure: current app-store line is 15.3.x, so caniuse's "15.5" looks like a numbering quirk; still no public release date for either

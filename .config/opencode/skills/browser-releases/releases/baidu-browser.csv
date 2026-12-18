@@ -1,0 +1,2 @@
+version,release_date,source,notes
+13.52,~2024,"convert-avif.to browser listing; yunnx.com apk listing","Current Android build per caniuse floor entry; aggregator dates it 2024-03, but other listings show 13.52.x maintenance into mid-2026 — year-level estimate only"
