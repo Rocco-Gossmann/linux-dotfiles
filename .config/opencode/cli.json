@@ -17,13 +17,13 @@
   "session": {
     "sidebar": "auto",
     "scrollbar": true,
-    "thinking": "show",
+    "thinking": "hide",
     "permissions": "prompt",
     "new_location": "launch",
     "tps": true,
     "markdown": "rendered",
-    "grouping": "auto",
-    "verbosity": "low"
+    "grouping": "none",
+    "verbosity": "medium"
   },
   "animations": true,
   "tabs": {
