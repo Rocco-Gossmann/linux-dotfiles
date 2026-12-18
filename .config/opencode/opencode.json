@@ -32,19 +32,17 @@
 			"package": "@opencode/ai/providers/openai-compatible",
 			"settings": { "baseURL": "http://127.0.0.1:8888/v1" },
 			"models": {
-				"unsloth/Qwen4-35B-A3B-GGUF": { "name": "Qwen4 35B A3B (Unsloth.Local)" 
-				}
+				"unsloth/Qwen4-35B-A3B-GGUF": { "name": "Qwen4 35B A3B (Unsloth.Local)" }
 			}
+
 		},
 
 		"unsloth.homeai": {
 			"name": "Unsloth (homeai)",
-			"env": ["UNSLOTH_TOKEN"],
 			"package": "@opencode/ai/providers/openai-compatible",
 			"settings": { "baseURL": "http://homeai:8888/v1" },
 			"models": {
-				"unsloth/Qwen4-35B-A3B-GGUF": { "name": "Qwen4 35B A3B (Unsloth.HomeAI)" 
-				}
+				"unsloth/Qwen4-35B-A3B-GGUF": { "name": "Qwen4 35B A3B (Unsloth.HomeAI)" }
 			}
 		},
 

@@ -27,10 +27,10 @@
   },
   "animations": true,
   "tabs": {
-    "mode": "on",
-    "layout": "vertical",
-    "scope": "cwd",
-    "indicators": "numbers"
+    "mode": "auto",
+    "layout": "horizontal",
+    "scope": "global",
+    "indicators": "status"
   },
   "prompt": {
     "paste": "compact",
