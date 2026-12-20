@@ -56,7 +56,13 @@ alias ta="[[ \"$TMUX\" = \"\" ]] && tmux -u attach || tmux choose-tree"
 
 alias du="du -chd1 2>/dev/null | sort -h -k 1,1"
 
-alias oc="RIPGREP_CONFIG_PATH=~/.rgrc opencode 2>/dev/null"
+alias unsloth-start="nohup unsloth studio run --silent --host 0.0.0.0 --api-only \
+  --parallel 4 \
+  --model unsloth/Qwen4-35B-A3B-GGUF:UD-IQ2_XXS \
+  --context-length 92000 > /tmp/unsloth_studio.log 2>&1 &
+"
+alias unsloth-stop="unsloth studio stop"
+
 alias lg=lazygit
 alias ldoc=lazydocker
 alias vim=nvim
